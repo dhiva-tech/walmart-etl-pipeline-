@@ -1,6 +1,6 @@
-from extract import extract_data
-from transform import transform_data
-from load import load_data
+from _extract import extract_data
+from _transform import transform_data
+from _load import load_data
 
 def run_pipeline():
 
