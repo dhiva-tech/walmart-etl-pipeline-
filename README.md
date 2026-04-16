@@ -1,6 +1,6 @@
 # Walmart ETL Pipeline
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements an **End-to-End ETL (Extract, Transform, Load) Pipeline** using Python.
 
@@ -8,7 +8,7 @@ The pipeline processes Walmart dataset, cleans the data, and loads it into a MyS
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * Python
 * Pandas
@@ -17,7 +17,7 @@ The pipeline processes Walmart dataset, cleans the data, and loads it into a MyS
 
 ---
 
-## 🔄 ETL Workflow
+##  ETL Workflow
 
 ### 1. Extract
 
@@ -36,7 +36,7 @@ The pipeline processes Walmart dataset, cleans the data, and loads it into a MyS
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 * `_extract.py` → Data extraction
 * `_transform.py` → Data cleaning & transformation
@@ -45,7 +45,7 @@ The pipeline processes Walmart dataset, cleans the data, and loads it into a MyS
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 python main.py
@@ -53,7 +53,7 @@ python main.py
 
 ---
 
-## 💡 Key Features
+##  Key Features
 
 * Modular ETL pipeline
 * Data cleaning using Pandas
@@ -61,14 +61,4 @@ python main.py
 
 ---
 
-## 📈 Future Improvements
 
-* Add logging
-* Add Airflow scheduling
-* Deploy pipeline on cloud
-
----
-
-## 👨‍💻 Author
-
-Dhivakar
